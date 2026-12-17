@@ -1,0 +1,18 @@
+{
+  "name": "ai-language-partner",
+  "displayName": "AI Language Partner - Facilitate adaptive roleplay conversations, grammar corrections, vocabulary drills, and CEFR coaching | Luyện giao tiếp ngoại ngữ nhập vai theo ngữ cảnh, sửa lỗi tự nhiên và mở rộng vốn từ CEFR",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-language-partner",
+  "homepage": "https://github.com/vbc-official/ai-language-partner",
+  "description": "Facilitate adaptive roleplay conversations, grammar corrections, vocabulary drills, and CEFR coaching. Luyện giao tiếp ngoại ngữ nhập vai theo ngữ cảnh, sửa lỗi tự nhiên và mở rộng vốn từ CEFR. Target: Language Learners / Người học ngoại ngữ.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Practice conversational fluency in a target language (e.g., English, Vietnamese, Japanese, French) via realistic roleplay",
+    "Get gentle, non-intrusive grammar and phrasing corrections while chatting",
+    "Prepare for specific speaking situations such as ordering at a cafe, a tech job interview, travel check-in, or client calls"
+  ]
+}
