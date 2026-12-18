@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-language-partner",
-  "homepage": "https://github.com/vbc-official/ai-language-partner",
+  "homepage": "https://github.com/vbc-official",
   "description": "Facilitate adaptive roleplay conversations, grammar corrections, vocabulary drills, and CEFR coaching. Luyện giao tiếp ngoại ngữ nhập vai theo ngữ cảnh, sửa lỗi tự nhiên và mở rộng vốn từ CEFR. Target: Language Learners / Người học ngoại ngữ.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
