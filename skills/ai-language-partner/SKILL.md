@@ -1,7 +1,7 @@
 ---
 name: ai-language-partner
 description: >-
-  Use when applying AI Language Partner: Facilitate adaptive roleplay conversations, grammar corrections, vocabulary drills, and CEFR coaching. Luyện giao tiếp ngoại ngữ nhập vai theo ngữ cảnh, sửa lỗi tự nhiên và mở rộng vốn từ CEFR.
+  Use when you need to facilitate adaptive roleplay conversations, grammar corrections, vocabulary drills, and CEFR coaching | Kích hoạt khi cần luyện giao tiếp ngoại ngữ nhập vai theo ngữ cảnh, sửa lỗi tự nhiên và mở rộng vốn từ CEFR.
 ---
 
 # AI Language Partner
